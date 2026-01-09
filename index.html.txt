@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dra Market 🏪</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Dra Market 🏪</div>
+    <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Développement & Scripts FiveM</h1>
+    <p>Solutions professionnelles, propres et performantes.</p>
+    <div class="buttons">
+        <a href="about.html" class="btn">Découvrir</a>
+        <a href="contact.html" class="btn btn-outline">Contact</a>
+    </div>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>Scripts FiveM</h3>
+        <p>OX / ESX / systèmes optimisés et sécurisés.</p>
+    </div>
+    <div class="card">
+        <h3>Projets RP</h3>
+        <p>Serveurs RP uniques, immersifs et évolutifs.</p>
+    </div>
+    <div class="card">
+        <h3>Support & Qualité</h3>
+        <p>Code propre, suivi et mises à jour régulières.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 – Dra Market 🏪
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact – Dra Market 🏪</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Dra Market 🏪</div>
+    <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page">
+    <h1>Contact</h1>
+    <p>Pour toute demande professionnelle :</p>
+
+    <div class="contact-box">
+        <p>📩 Discord : <strong>Dra#0001</strong></p>
+        <p>💼 Services : Scripts / RP / Développement</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 – Dra Market 🏪
+</footer>
+
+</body>
+</html>
